@@ -4,11 +4,11 @@ export const loginData = {
 };
 
 export const employeeData = {
-    firstName: "Mrs",
-    middleName: "A",
-    lastName: "Bon",
-    employeeId: "1549",
-    username: "Ms A Bon", 
+    firstName: "SK",
+    middleName: "Washif",
+    lastName: "Fishal",
+    employeeId: "1812",
+    username: "SK Washif Fishal", 
     password: "Password123",
     
     // Contact Data
@@ -18,9 +18,9 @@ export const employeeData = {
     state: "Dhaka Dvision",
     zip: "1299",
     country: "Bangladesh",
-    homePhone: "02157456",
-    mobilePhone: "01214745678",
-    workPhone: "01912711678",
-    workEmail: "washif.w@example.com",
-    otherEmail: "washif.p@example.com"
+    homePhone: "02157454",
+    mobilePhone: "01214745568",
+    workPhone: "01912711688",
+    workEmail: "washif.gg@example.com",
+    otherEmail: "washif.oo@example.com"
 };
